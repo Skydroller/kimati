@@ -487,8 +487,71 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: #fff;
 }
 
+.bags {
+  background: linear-gradient(180deg, var(--teal-50), #fff 35%);
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
 .products h2,
+.bags h2,
 .usage h2 { color: var(--teal-950); }
+
+.bags-intro {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-family: var(--font-hi);
+}
+
+.bag-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.bag-card {
+  background: #fff;
+  border: 1px solid rgba(14, 106, 103, 0.1);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.bag-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+  background: #f4f7f6;
+}
+
+.bag-body {
+  padding: 1.1rem 1.15rem 1.3rem;
+}
+
+.bag-body h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--teal-950);
+}
+
+.bag-slogan {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-hi);
+  font-weight: 700;
+  color: var(--teal-800);
+}
+
+.bag-body ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.94rem;
+  font-family: var(--font-hi);
+}
+
+.bag-body li + li { margin-top: 0.3rem; }
 
 .usage {
   background: linear-gradient(180deg, #fff, var(--teal-50));
@@ -659,7 +722,12 @@ ul { margin: 0; padding: 0; list-style: none; }
   .contact-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
   .feed-alt .feed-copy { order: 2; }
   .feed-alt .feed-visual { order: 1; }
+  .bag-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1.2fr 1fr 1fr 1.2fr; align-items: start; }
+}
+
+@media (min-width: 1100px) {
+  .bag-grid { grid-template-columns: repeat(4, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
