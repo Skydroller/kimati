@@ -706,7 +706,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .float-btn:hover { transform: translateY(-3px) scale(1.04); }
 
-.float-btn svg { width: 26px; height: 26px; }
+.float-btn svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
 
 .float-call {
   background: #0e6a67;
@@ -714,6 +718,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .float-wa {
   background: #25d366;
+}
+
+.float-wa svg {
+  width: 30px;
+  height: 30px;
 }
 
 @keyframes zoom {
