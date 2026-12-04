@@ -4,286 +4,402 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kimati Cattle Feed | किमती पशु आहार</title>
-  <meta name="description" content="Kimati Cattle Feed — सही पोषण, उत्तम स्वास्थ्य। Premium cattle feed for cows and buffaloes. Bagha Purana, Samalsar, Punjab." />
+  <meta name="description" content="Kimati Cattle Feed — सही पोषण, उत्तम स्वास्थ्य। Premium cattle feed for cows and buffaloes from Bagha Purana, Samalsar, Punjab." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="announcement">
+    <div class="announcement-track" aria-hidden="true">
+      <span>Kimati Cattle Feed ★ सही पोषण, उत्तम स्वास्थ्य ★ Free Home Delivery ★ किमती पशु आहार ★</span>
+      <span>Kimati Cattle Feed ★ सही पोषण, उत्तम स्वास्थ्य ★ Free Home Delivery ★ किमती पशु आहार ★</span>
+    </div>
+  </div>
+
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Kimati Cattle Feed home">
-      <img src="assets/logo.jpg" alt="Kimati logo" class="brand-mark" width="48" height="48" />
-      <span class="brand-text">
+    <a class="brand" href="#top">
+      <img src="assets/logo.jpg" alt="" class="brand-mark" width="52" height="52" />
+      <span>
         <strong>Kimati</strong>
-        <small>किमती पशु आहार</small>
+        <small>Where Nutrition Meets Profit</small>
       </span>
     </a>
-    <nav class="nav" aria-label="Primary">
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#purpose">About</a>
       <a href="#products">Products</a>
-      <a href="#benefits">Benefits</a>
-      <a href="#usage">Usage</a>
+      <a href="#steps">Programs</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="tel:+918690999291">Call Now</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
   </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#top">Home</a>
+    <a href="#purpose">About</a>
+    <a href="#products">Products</a>
+    <a href="#steps">Programs</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact Us</a>
+    <a class="menu-call" href="tel:+918690999291">Call 86909 99291</a>
+  </div>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-media" aria-hidden="true">
-        <img src="assets/brand-hero.jpg" alt="" />
-        <div class="hero-veil"></div>
-      </div>
-      <div class="hero-content">
-        <p class="hero-tag">पशु आहार · Punjab</p>
+      <img class="hero-bg" src="assets/brand-hero.jpg" alt="" />
+      <div class="hero-veil"></div>
+      <div class="hero-inner">
+        <p class="hero-kicker">किमती पशु आहार · Punjab</p>
         <h1>Kimati</h1>
         <p class="hero-line">सही पोषण, उत्तम स्वास्थ्य</p>
-        <p class="hero-sub">Balanced cattle feed for healthier animals, more milk, and better profit for dairy farmers.</p>
+        <p class="hero-sub">Trusted cattle feed for healthier animals, higher milk yield, and better farm profit.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+918690999291">86909 99291</a>
-          <a class="btn btn-ghost" href="#products">View Feeds</a>
+          <a class="btn btn-gold" href="#products">Our Products</a>
+          <a class="btn btn-outline" href="tel:+918690999291">Call Now</a>
         </div>
       </div>
     </section>
 
-    <section class="strip" aria-label="Highlights">
-      <div class="strip-item">
-        <span class="strip-icon" aria-hidden="true">🐃</span>
-        <p>देशी भैंस</p>
-      </div>
-      <div class="strip-item">
-        <span class="strip-icon" aria-hidden="true">🐄</span>
-        <p>देसी गाय</p>
-      </div>
-      <div class="strip-item">
-        <span class="strip-icon" aria-hidden="true">🌿</span>
-        <p>उत्तम पोषण</p>
-      </div>
-      <div class="strip-item">
-        <span class="strip-icon" aria-hidden="true">🚚</span>
-        <p>Free Home Delivery</p>
+    <section class="purpose" id="purpose">
+      <div class="section-wrap">
+        <p class="eyebrow light">Our Purpose, Principles &amp; Path Forward</p>
+        <h2>Built for farmers. Proven in the dairy shed.</h2>
+        <p class="lead">At Kimati, we build trust, performance, and long-term partnerships with dairy farmers through balanced nutrition for cows and buffaloes.</p>
+
+        <div class="purpose-grid">
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">✓</div>
+            <h3>Trusted Quality</h3>
+            <p>Premium balanced feed prepared for desi cows and buffaloes with consistent results farmers can see.</p>
+          </article>
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">⚗</div>
+            <h3>Scientifically Balanced</h3>
+            <p>Formulated nutrition that supports digestion, milk yield, Fat/SNF/Protein, and overall animal health.</p>
+          </article>
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">🌱</div>
+            <h3>Stage-wise Nutrition</h3>
+            <p>From calf starter to heifer, transition, and high-yield mash/pellet — right feed at every life stage.</p>
+          </article>
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">🤝</div>
+            <h3>Farmer-First Service</h3>
+            <p>Free home delivery to villages every 15 days, open-bag complaint return, and clear payment terms.</p>
+          </article>
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">🛡</div>
+            <h3>Immunity Support</h3>
+            <p>Helps animals stay productive with better disease resistance and stronger body condition.</p>
+          </article>
+          <article class="purpose-card">
+            <div class="purpose-icon" aria-hidden="true">₹</div>
+            <h3>More Profit</h3>
+            <p>Low cost, high return — healthier animals, more milk, and stronger dairy income.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section benefits" id="benefits">
-      <div class="section-head">
-        <p class="eyebrow">किमती फीड के फायदे</p>
-        <h2>Healthy animal. More milk. More profit.</h2>
-        <p>Trusted nutrition for breeding, calf growth, milk quality, and farm returns.</p>
+    <section class="steps" id="steps">
+      <div class="section-wrap">
+        <p class="eyebrow">Dairy Success Path</p>
+        <h2>3 Steps to Sustainable Dairy Success with Kimati</h2>
+
+        <article class="step-card">
+          <span class="step-badge">STEP 01</span>
+          <img src="assets/calf-feeds.jpg" alt="Kimati calf nutrition program" />
+          <div class="step-copy">
+            <h3>Right Nutrition at Every Life Stage</h3>
+            <p>Calf Starter → Calf Grower → Heifer Feed builds high-performing animals from day one.</p>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <span class="step-badge">STEP 02</span>
+          <img src="assets/heifer-transition.jpg" alt="Kimati transition and care feed" />
+          <div class="step-copy">
+            <h3>Care Around Calving</h3>
+            <p>Transition Feed before and after calving protects recovery, appetite, and a strong milk start.</p>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <span class="step-badge">STEP 03</span>
+          <img src="assets/cattle-10000.jpg" alt="Kimati lactation feed range" />
+          <div class="step-copy">
+            <h3>Smart Feeding for Milk &amp; Profit</h3>
+            <p>Kimati 10000 Mash/Pellet and Binola Khal support consistent yield, fat, and farm income.</p>
+          </div>
+        </article>
       </div>
-      <ul class="benefit-grid">
-        <li><strong>समय पर गाभिन</strong><span>Animals conceive on schedule</span></li>
-        <li><strong>बछड़ों का विकास</strong><span>Stronger calf growth</span></li>
-        <li><strong>दूध उत्पादन वृद्धि</strong><span>Higher milk yield</span></li>
-        <li><strong>Fat · SNF · Protein</strong><span>Better milk composition</span></li>
-        <li><strong>रोग प्रतिरोधक क्षमता</strong><span>Supports immunity</span></li>
-        <li><strong>कम खर्च, अधिक लाभ</strong><span>Lower cost, higher returns</span></li>
-        <li><strong>स्वस्थ पशु</strong><span>Happy, productive dairy</span></li>
-      </ul>
-      <figure class="benefit-visual">
-        <img src="assets/benefits.jpg" alt="Kimati feed benefits and usage guide" />
-      </figure>
     </section>
 
-    <section class="section products" id="products">
-      <div class="section-head">
-        <p class="eyebrow">हमारी प्रमुख फीड</p>
-        <h2>Complete feed range</h2>
-        <p>From newborn calves to high-yielding milch animals — every stage covered.</p>
+    <section class="products" id="products">
+      <div class="section-wrap">
+        <p class="eyebrow">Product Range</p>
+        <h2>Checkout Our Product Range</h2>
+
+        <div class="product-rail" tabindex="0">
+          <article class="product-card">
+            <img src="assets/calf-feeds.jpg" alt="Kimati Calf Starter" />
+            <h3>Calf Starter</h3>
+            <p>7–10 days after birth · up to 3 months</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/calf-feeds.jpg" alt="Kimati Calf Grower" />
+            <h3>Calf Grower</h3>
+            <p>3–12 months · strong growth</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/heifer-transition.jpg" alt="Kimati Heifer Feed" />
+            <h3>Heifer Feed</h3>
+            <p>After 12 months · till pregnancy</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/heifer-transition.jpg" alt="Kimati Transition Feed" />
+            <h3>Transition Feed</h3>
+            <p>±21 days around calving</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/bag-10000.jpg" alt="Kimati 10000 Mash" />
+            <h3>10000 Mash</h3>
+            <p>High-yield cows &amp; buffaloes</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/cattle-10000.jpg" alt="Kimati 10000 Pellet" />
+            <h3>10000 Pellet</h3>
+            <p>Less wastage · better efficiency</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/bag-8000.jpg" alt="Kimati 8000 Balanced Cattle Feed" />
+            <h3>Kimati 8000</h3>
+            <p>Balanced cattle feed</p>
+            <a href="#contact">Know More</a>
+          </article>
+          <article class="product-card">
+            <img src="assets/cattle-10000.jpg" alt="Kimati Binola Khal" />
+            <h3>Binola Khal</h3>
+            <p>Protein-rich cottonseed cake</p>
+            <a href="#contact">Know More</a>
+          </article>
+        </div>
       </div>
-
-      <article class="product">
-        <div class="product-copy">
-          <p class="product-stage">0–3 months</p>
-          <h3>Calf Starter</h3>
-          <p>Balanced starter for male and female calves. Begin 7–10 days after birth to build solid-feed habit, rumen development, and strong immunity.</p>
-          <ul>
-            <li>Start 100–200 g daily, rise to 1–1.5 kg</li>
-            <li>Use up to 90 days</li>
-            <li>Then switch to Kimati Calf Grower</li>
-          </ul>
-        </div>
-        <div class="product-visual">
-          <img src="assets/calf-feeds.jpg" alt="Kimati Calf Starter and Calf Grower bags" />
-        </div>
-      </article>
-
-      <article class="product product-alt">
-        <div class="product-copy">
-          <p class="product-stage">3–12 months</p>
-          <h3>Calf Grower</h3>
-          <p>Fast growth feed for older calves — strong bones, muscle development, and balanced body weight. Prepares heifers for future milk potential.</p>
-          <ul>
-            <li>1–2 kg daily as per age and fodder</li>
-            <li>Feed with green and dry fodder</li>
-            <li>After 12 months: Kimati Heifer Feed</li>
-          </ul>
-        </div>
-        <div class="product-visual">
-          <img src="assets/calf-feeds.jpg" alt="Kimati Calf Grower packaging" />
-        </div>
-      </article>
-
-      <article class="product">
-        <div class="product-copy">
-          <p class="product-stage">12 months → pregnancy</p>
-          <h3>Heifer Feed</h3>
-          <p>Built for balanced heifer development and timely conception. Helps reach the right age and weight for a strong milk-production foundation.</p>
-          <ul>
-            <li>2–3 kg daily</li>
-            <li>Avg. gain potential 500–700 g/day with good management</li>
-            <li>Continue until pregnancy, then Transition Feed</li>
-          </ul>
-        </div>
-        <div class="product-visual">
-          <img src="assets/heifer-transition.jpg" alt="Kimati Heifer Feed and Transition Feed" />
-        </div>
-      </article>
-
-      <article class="product product-alt">
-        <div class="product-copy">
-          <p class="product-stage">±21 days around calving</p>
-          <h3>Transition Feed</h3>
-          <p>Special diet for the transition window before and after calving. Maintains appetite, balances energy, and supports a strong start to lactation.</p>
-          <ul>
-            <li>Start ~21 days before calving</li>
-            <li>2–3 kg daily</li>
-            <li>Continue 21 days after calving</li>
-          </ul>
-        </div>
-        <div class="product-visual">
-          <img src="assets/heifer-transition.jpg" alt="Kimati Transition Feed bag" />
-        </div>
-      </article>
-
-      <article class="product">
-        <div class="product-copy">
-          <p class="product-stage">High yield milch animals</p>
-          <h3>Kimati 10000 Mash &amp; Pellet</h3>
-          <p>Premium balanced feed for cows yielding 15–25 L and buffaloes yielding 12–20 L. High protein, energy, minerals, and vitamins.</p>
-          <ul>
-            <li><strong>Mash:</strong> soak 5–7 minutes before feeding</li>
-            <li><strong>Pellet:</strong> feed dry; less wastage, better efficiency</li>
-            <li>~1 kg feed per 2.5–3 L milk</li>
-          </ul>
-        </div>
-        <div class="product-visual">
-          <img src="assets/cattle-10000.jpg" alt="Kimati 10000 Mash, Pellet and Binola Khal" />
-        </div>
-      </article>
-
-      <article class="product product-alt">
-        <div class="product-copy">
-          <p class="product-stage">Protein booster</p>
-          <h3>Binola Khal</h3>
-          <p>Premium cottonseed cake — rich in protein and energy. Helps maintain milk, fat, and body condition alongside Kimati feed and fodder.</p>
-          <ul>
-            <li>1–3 kg daily for large milch animals</li>
-            <li>Feed with Kimati cattle feed + green/dry fodder</li>
-          </ul>
-        </div>
-        <div class="product-visual product-bags">
-          <img src="assets/bag-10000.jpg" alt="Kimati 10000 bag design" />
-          <img src="assets/bag-8000.jpg" alt="Kimati 8000 balanced cattle feed bag" />
-        </div>
-      </article>
     </section>
 
-    <section class="section usage" id="usage">
-      <div class="section-head">
-        <p class="eyebrow">उपयोग कैसे करें</p>
-        <h2>How to use Kimati Feed</h2>
+    <section class="stats" id="milestones">
+      <div class="section-wrap">
+        <p class="eyebrow light">Our Milestone</p>
+        <h2>Kimati at a glance</h2>
+        <div class="stats-grid">
+          <div>
+            <strong data-count="8">0</strong>
+            <span>Quality Products</span>
+          </div>
+          <div>
+            <strong data-count="15">0</strong>
+            <span>Day Delivery Cycle</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Farmer Focus</span>
+          </div>
+          <div>
+            <strong>PB</strong>
+            <span>Serving Punjab Farmers</span>
+          </div>
+        </div>
       </div>
-      <ol class="usage-list">
-        <li><strong>भैंस:</strong> 1 kg milk पर 500 g Kimati Feed</li>
-        <li><strong>गाय:</strong> 1 kg milk पर 400 g Kimati Feed</li>
-        <li>पहले 3–4 दिन पुरानी फीड के साथ मिलाकर खिलाएँ</li>
-        <li>3–4 दिन बाद पूरी मात्रा में Kimati Feed दें</li>
-        <li>हरा चारा, सूखा चारा और साफ पानी हमेशा उपलब्ध रखें</li>
-        <li>सानी बनाएँ तो 5 मिनट से अधिक न भिगोएँ</li>
-      </ol>
-      <p class="slogan">स्वस्थ पशु — अधिक दूध — अधिक लाभ</p>
     </section>
 
-    <section class="section delivery" id="delivery">
-      <div class="delivery-grid">
+    <section class="usage" id="usage">
+      <div class="section-wrap">
+        <p class="eyebrow">How to Use</p>
+        <h2>किमती फीड का उपयोग कैसे करें</h2>
+        <ol class="usage-grid">
+          <li><strong>भैंस:</strong> 1 kg दूध पर 500 g Kimati Feed</li>
+          <li><strong>गाय:</strong> 1 kg दूध पर 400 g Kimati Feed</li>
+          <li>पहले 3–4 दिन पुरानी फीड के साथ मिलाकर खिलाएँ</li>
+          <li>3–4 दिन बाद पूरी मात्रा में Kimati Feed दें</li>
+          <li>हरा चारा, सूखा चारा और साफ पानी हमेशा उपलब्ध रखें</li>
+          <li>सानी बनाएँ तो 5 मिनट से अधिक न भिगोएँ</li>
+        </ol>
+        <p class="slogan">स्वस्थ पशु — अधिक दूध — अधिक लाभ</p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-wrap">
+        <p class="eyebrow">Support</p>
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>What is Kimati Cattle Feed known for?</summary>
+            <p>Kimati provides balanced cattle feed for desi cows and buffaloes — supporting animal health, milk yield, and farmer profit with stage-wise nutrition.</p>
+          </details>
+          <details>
+            <summary>What products does Kimati offer?</summary>
+            <p>Calf Starter, Calf Grower, Heifer Feed, Transition Feed, Kimati 10000 Mash &amp; Pellet, Kimati 8000, and Binola Khal.</p>
+          </details>
+          <details>
+            <summary>Do you provide home delivery?</summary>
+            <p>Yes. Free home delivery — the vehicle visits your village every 15 days. First deal requires 60% payment; balance can be paid after 15 days.</p>
+          </details>
+          <details>
+            <summary>What if there is a complaint about the feed?</summary>
+            <p>If there is a complaint, an open bag can be returned. Always take a signed receipt after taking bags and making payment.</p>
+          </details>
+          <details>
+            <summary>How can I place an order?</summary>
+            <p>Call or WhatsApp <a href="tel:+918690999291">86909 99291</a> or email <a href="mailto:kimaticattelfeed@gmail.com">kimaticattelfeed@gmail.com</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-wrap contact-grid">
         <div>
-          <p class="eyebrow">Service</p>
-          <h2>Free home delivery</h2>
-          <p>Village delivery every 15 days. Open-bag complaint return accepted. Always take a signed receipt after payment.</p>
-          <ul class="terms">
-            <li>First deal: 60% payment upfront</li>
-            <li>Balance payable after 15 days</li>
-            <li>Receipt needs customer + employee signatures</li>
+          <p class="eyebrow light">Contact Details</p>
+          <h2>Get in touch with Kimati</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="ci">📍</span>
+              Kot Kapura – Moga Rd, Bagha Purana, Samalsar, Punjab 142049
+            </li>
+            <li>
+              <span class="ci">📞</span>
+              <a href="tel:+918690999291">+91 86909 99291</a>
+            </li>
+            <li>
+              <span class="ci">✉️</span>
+              <a href="mailto:kimaticattelfeed@gmail.com">kimaticattelfeed@gmail.com</a>
+            </li>
           </ul>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="tel:+918690999291">Call</a>
+            <a class="btn btn-outline" href="https://wa.me/918690999291" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
         </div>
-        <figure>
-          <img src="assets/delivery-flyer.jpg" alt="Kimati free home delivery and terms" />
-        </figure>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="contact-panel">
-        <p class="eyebrow">Get in touch</p>
-        <h2>Kimati Cattle Feed</h2>
-        <p class="contact-tag">किमती ट्रेडर्स · पशु आहार</p>
-        <address>
-          <p>
-            Kot Kapura – Moga Rd,<br />
-            Bagha Purana, Samalsar,<br />
-            Punjab 142049
-          </p>
-          <p>
-            <a href="tel:+918690999291">+91 86909 99291</a><br />
-            <a href="mailto:kimaticattelfeed@gmail.com">kimaticattelfeed@gmail.com</a>
-          </p>
-        </address>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="tel:+918690999291">Call</a>
-          <a class="btn btn-ghost" href="https://wa.me/918690999291" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn btn-ghost" href="mailto:kimaticattelfeed@gmail.com">Email</a>
+        <div class="map-box">
+          <iframe
+            title="Kimati Cattle Feed map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Kot%20Kapura%20-%20Moga%20Rd%2C%20Bagha%20Purana%2C%20Samalsar%2C%20Punjab%20142049&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          ></iframe>
         </div>
-      </div>
-      <div class="map-embed">
-        <iframe
-          title="Kimati Cattle Feed location map"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          src="https://maps.google.com/maps?q=Kot%20Kapura%20-%20Moga%20Rd%2C%20Bagha%20Purana%2C%20Samalsar%2C%20Punjab%20142049&t=&z=14&ie=UTF8&iwloc=&output=embed"
-        ></iframe>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>
-      <strong>Kimati Cattle Feed</strong>
-      <span>सही पोषण, उत्तम स्वास्थ्य</span>
+    <div class="footer-grid section-wrap">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <img src="assets/logo.jpg" alt="" class="brand-mark" width="52" height="52" />
+          <span>
+            <strong>Kimati</strong>
+            <small>Cattle Feed · पशु आहार</small>
+          </span>
+        </a>
+        <p>सही पोषण, उत्तम स्वास्थ्य</p>
+      </div>
+      <div>
+        <h5>Our Products</h5>
+        <ul>
+          <li><a href="#products">Calf Care</a></li>
+          <li><a href="#products">Transition Care</a></li>
+          <li><a href="#products">Lactation Feed</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Useful Links</h5>
+        <ul>
+          <li><a href="#purpose">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact Details</h5>
+        <ul>
+          <li>Bagha Purana, Samalsar, Punjab 142049</li>
+          <li><a href="tel:+918690999291">+91 86909 99291</a></li>
+          <li><a href="mailto:kimaticattelfeed@gmail.com">kimaticattelfeed@gmail.com</a></li>
+        </ul>
+      </div>
     </div>
-    <p>© <span id="year"></span> Kimati Traders · Bagha Purana, Punjab</p>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Kimati Traders. All Rights Reserved.</p>
+    </div>
   </footer>
+
+  <a class="wa-float" href="https://wa.me/918690999291" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M19.11 17.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49s1.08 2.89 1.23 3.09c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/><path fill="currentColor" d="M16.02 3C9.4 3 4.03 8.37 4.03 15c0 2.2.6 4.25 1.64 6.02L4 29l8.17-2.14A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.63 28 15S22.64 3 16.02 3zm0 21.82c-1.98 0-3.81-.58-5.36-1.58l-.38-.24-4.85 1.27 1.3-4.72-.25-.4A9.8 9.8 0 0 1 6.2 15c0-5.42 4.41-9.82 9.82-9.82 5.42 0 9.82 4.4 9.82 9.82 0 5.41-4.4 9.82-9.82 9.82z"/></svg>
+  </a>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
     const header = document.querySelector(".site-header");
-    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 24);
+    const menuBtn = document.querySelector(".menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 10);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
 
-    const revealEls = document.querySelectorAll(".section, .product, .strip-item");
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add("in-view");
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    revealEls.forEach((el) => io.observe(el));
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.hasAttribute("hidden") === false;
+      if (open) {
+        mobileMenu.hidden = true;
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.classList.remove("open");
+      } else {
+        mobileMenu.hidden = false;
+        menuBtn.setAttribute("aria-expanded", "true");
+        menuBtn.classList.add("open");
+      }
+    });
+
+    mobileMenu.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileMenu.hidden = true;
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.classList.remove("open");
+      });
+    });
+
+    const counters = document.querySelectorAll("[data-count]");
+    const countIo = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = Number(el.dataset.count);
+        let current = 0;
+        const step = Math.max(1, Math.round(target / 40));
+        const tick = () => {
+          current = Math.min(target, current + step);
+          el.textContent = current;
+          if (current < target) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        countIo.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach((el) => countIo.observe(el));
   </script>
 </body>
 </html>
