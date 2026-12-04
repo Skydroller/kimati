@@ -684,22 +684,37 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: rgba(255, 255, 255, 0.72);
 }
 
-.wa-float {
+.float-actions {
   position: fixed;
-  left: 1rem;
+  right: 1rem;
   bottom: 1rem;
   z-index: 60;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.float-btn {
   width: 56px;
   height: 56px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #25d366;
   color: #fff;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s ease;
 }
 
-.wa-float svg { width: 28px; height: 28px; }
+.float-btn:hover { transform: translateY(-3px) scale(1.04); }
+
+.float-btn svg { width: 26px; height: 26px; }
+
+.float-call {
+  background: #0e6a67;
+}
+
+.float-wa {
+  background: #25d366;
+}
 
 @keyframes zoom {
   from { transform: scale(1.08); }
