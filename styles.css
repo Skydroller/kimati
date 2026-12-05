@@ -50,43 +50,23 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
+  flex-shrink: 0;
 }
 
-.logo-mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  font-size: 1.15rem;
-  background: linear-gradient(145deg, #2f9e55, #1f6b3a 55%, #c9a227);
-  box-shadow: 0 6px 16px rgba(31, 107, 58, 0.28);
+.logo-img {
+  width: auto;
+  height: 56px;
+  object-fit: contain;
+  display: block;
 }
 
-.logo-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.05;
-}
-
-.logo-main {
-  font-weight: 800;
-  font-size: 1.35rem;
-  letter-spacing: 0.04em;
-  background: linear-gradient(90deg, #1f6b3a, #2f9e55 45%, #c9a227);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.logo-sub {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: #2f9e55;
+.footer-logo-img {
+  height: 88px;
+  background: #f7f3e8;
+  border-radius: 14px;
+  padding: 0.35rem 0.55rem;
 }
 
 .nav {
@@ -581,15 +561,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding-bottom: 1.6rem;
 }
 
-.footer-logo .logo-main {
-  background: linear-gradient(90deg, #8fd9a8, #c9a227);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.footer-logo .logo-sub { color: #8fd9a8; }
-.footer-logo .logo-mark {
-  background: linear-gradient(145deg, #2f9e55, #c9a227);
+.footer-logo {
+  display: inline-flex;
+  margin-bottom: 0.6rem;
 }
 
 .footer h4 {
@@ -649,6 +623,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   .menu-btn { display: none; }
   .nav { display: flex; }
   .nav-cta { display: inline-flex; }
+  .logo-img { height: 64px; }
+  .footer-logo-img { height: 100px; }
   .pack-item { width: 260px; }
   .benefit-grid { grid-template-columns: repeat(3, 1fr); }
   .usage-grid { grid-template-columns: 1fr 1fr; }
