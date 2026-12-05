@@ -13,8 +13,13 @@
 <body>
   <header class="topbar">
     <a class="logo" href="#home">
-      <span class="logo-main">KIMATI</span>
-      <span class="logo-sub">CATTLE FEED</span>
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="#fff" d="M12 2c2.8 3.4 4 6.4 4 9.2 0 2.4-1.3 4.3-3.2 5.2.5-1.5.8-3.2.8-5 0-2.4-.8-4.7-2.2-6.8-1.4 2.1-2.2 4.4-2.2 6.8 0 1.8.3 3.5.8 5C8.3 15.5 7 13.6 7 11.2 7 8.4 8.2 5.4 12 2zm0 20c-1.7-1.5-3.5-3.7-3.5-6.4 0-1.3.3-2.5.8-3.6.6 2.1 1.6 3.9 2.7 5.3 1.1-1.4 2.1-3.2 2.7-5.3.5 1.1.8 2.3.8 3.6 0 2.7-1.8 4.9-3.5 6.4z"/></svg>
+      </span>
+      <span class="logo-text">
+        <span class="logo-main">KIMATI</span>
+        <span class="logo-sub">CATTLE FEED</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="#home">Home</a>
@@ -42,74 +47,59 @@
 
   <main id="home">
     <section class="hero">
-      <img class="hero-img" src="assets/brand-hero.jpg" alt="Kimati cattle farm and livestock" />
+      <img class="hero-img" src="assets/hero-farm.jpg" alt="Indian farm with buffaloes grazing in green fields" />
       <div class="hero-shade"></div>
       <div class="hero-copy">
-        <h1>Healthy Animals, Prosperous Farmers</h1>
-        <p>Pure &amp; Nutritious Cattle Feed</p>
-        <a class="btn btn-solid" href="#products">Explore Products</a>
+        <p class="hero-kicker">Kimati Cattle Feed · Punjab</p>
+        <h1>Healthy Animals,<br />Prosperous Farmers</h1>
+        <p class="hero-sub">Pure &amp; Nutritious Cattle Feed for desi cows and buffaloes</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#products">Explore Products</a>
+          <a class="btn btn-ghost" href="tel:+918690999291">Call Now</a>
+        </div>
       </div>
     </section>
 
     <section class="section products" id="products">
-      <div class="wrap">
+      <div class="wrap products-head">
         <h2>Our Products</h2>
-        <p class="section-sub">Balanced cattle feed for every stage — from calf to high-yield milch animals.</p>
+        <p class="section-sub">Kimati feed packs — scroll through our bag range</p>
+      </div>
 
-        <div class="product-grid">
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/product-10000-green.jpg" alt="Kimati 10000 Balanced Cattle Feed" />
-            </div>
-            <h3>Kimati 10000 (50kg)</h3>
-            <p class="specs">Protein: 22% · Fat: 4% · Boosts milk &amp; fat</p>
-            <a class="btn btn-outline" href="#details-10000">View Details</a>
-          </article>
-
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/product-8000-green.jpg" alt="Kimati 8000 Balanced Cattle Feed" />
-            </div>
-            <h3>Kimati 8000 (50kg)</h3>
-            <p class="specs">More milk, more ghee, more butter</p>
-            <a class="btn btn-outline" href="#details-8000">View Details</a>
-          </article>
-
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/calf-feeds.jpg" alt="Kimati Calf Starter" />
-            </div>
-            <h3>Kimati Calf Starter (25kg)</h3>
-            <p class="specs">Fast growth formula for young calves</p>
-            <a class="btn btn-outline" href="#details-calf">View Details</a>
-          </article>
-
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/heifer-transition.jpg" alt="Kimati Heifer and Transition Feed" />
-            </div>
-            <h3>Heifer &amp; Transition Feed</h3>
-            <p class="specs">Balanced growth · Calving recovery support</p>
-            <a class="btn btn-outline" href="#details-heifer">View Details</a>
-          </article>
-
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/cattle-10000.jpg" alt="Kimati 10000 Mash and Pellet" />
-            </div>
-            <h3>10000 Mash &amp; Pellet</h3>
-            <p class="specs">For cows 15–25L · Buffaloes 12–20L</p>
-            <a class="btn btn-outline" href="#details-mash">View Details</a>
-          </article>
-
-          <article class="product-card">
-            <div class="product-media">
-              <img src="assets/product-10000-red.jpg" alt="Kimati Binola Khal and feed range" />
-            </div>
-            <h3>Binola Khal (50kg)</h3>
-            <p class="specs">Protein-rich cottonseed cake</p>
-            <a class="btn btn-outline" href="#details-binola">View Details</a>
-          </article>
+      <div class="pack-marquee" aria-label="Kimati product packs">
+        <div class="pack-track">
+          <figure class="pack-item">
+            <img src="assets/product-10000-green.jpg" alt="Kimati 10000 green bag" />
+            <figcaption>Kimati 10000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-10000-red.jpg" alt="Kimati 10000 red bag" />
+            <figcaption>Kimati 10000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-8000-green.jpg" alt="Kimati 8000 green bag" />
+            <figcaption>Kimati 8000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-8000-purple.jpg" alt="Kimati 8000 purple bag" />
+            <figcaption>Kimati 8000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-10000-green.jpg" alt="" aria-hidden="true" />
+            <figcaption>Kimati 10000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-10000-red.jpg" alt="" aria-hidden="true" />
+            <figcaption>Kimati 10000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-8000-green.jpg" alt="" aria-hidden="true" />
+            <figcaption>Kimati 8000</figcaption>
+          </figure>
+          <figure class="pack-item">
+            <img src="assets/product-8000-purple.jpg" alt="" aria-hidden="true" />
+            <figcaption>Kimati 8000</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -123,7 +113,7 @@
           <p>We focus on better animal health, higher milk yield and more profit for dairy farmers — with free home delivery to villages every 15 days.</p>
           <a class="btn btn-solid" href="#contact">Contact Us</a>
         </div>
-        <img class="about-img" src="assets/brand-hero.jpg" alt="Kimati brand livestock" />
+        <img class="about-img" src="assets/hero-farm.jpg" alt="Indian farm with cattle grazing" />
       </div>
     </section>
 
@@ -282,8 +272,13 @@
     <div class="wrap footer-grid">
       <div>
         <div class="logo footer-logo">
-          <span class="logo-main">KIMATI</span>
-          <span class="logo-sub">CATTLE FEED</span>
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path fill="#fff" d="M12 2c2.8 3.4 4 6.4 4 9.2 0 2.4-1.3 4.3-3.2 5.2.5-1.5.8-3.2.8-5 0-2.4-.8-4.7-2.2-6.8-1.4 2.1-2.2 4.4-2.2 6.8 0 1.8.3 3.5.8 5C8.3 15.5 7 13.6 7 11.2 7 8.4 8.2 5.4 12 2zm0 20c-1.7-1.5-3.5-3.7-3.5-6.4 0-1.3.3-2.5.8-3.6.6 2.1 1.6 3.9 2.7 5.3 1.1-1.4 2.1-3.2 2.7-5.3.5 1.1.8 2.3.8 3.6 0 2.7-1.8 4.9-3.5 6.4z"/></svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-main">KIMATI</span>
+            <span class="logo-sub">CATTLE FEED</span>
+          </span>
         </div>
         <p>Healthy Animal — More Milk — More Profit</p>
       </div>
